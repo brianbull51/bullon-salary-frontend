@@ -10,7 +10,7 @@ app.config["SECRET_KEY"] = "sdfgsgsheryjw6qgbdtjr68w3456w3rgwyh"
 CORS(app)
 
 # Get this URL from the Azure Overview page of your API web app
-api_url = "bullon-salary-api-cqhaemdfccehb7gu.eastus2-01.azurewebsites.net"  # base url for API endpoints
+api_url = "https://bullon-salary-api-cqhaemdfccehb7gu.eastus2-01.azurewebsites.net"  # base url for API endpoints
 
 
 # main index page route
